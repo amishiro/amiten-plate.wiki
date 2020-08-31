@@ -58,5 +58,7 @@ powershellで**node -v**と入力し、先程インストールしたバージ�
 
 以上で自動切り替えが有効になる。.node-versionファイルのあるフォルダをpowershellから開くと、自動でバージョンが切り替えられ、メッセージが表示される(例:*PATH += $env:LOCALAPPDATA\nvs\node\14.9.0\x64*)。
 
+***
+
 その他の仕様等に関しては本家サイトを参照。
 https://github.com/jasongin/nvs
